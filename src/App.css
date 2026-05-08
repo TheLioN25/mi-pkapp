@@ -1,0 +1,173 @@
+.app-shell {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 0 16px 24px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.menu,
+.toolbar {
+  display: flex;
+  gap: 8px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d8d8d8;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stats {
+  margin: 14px 0 20px;
+}
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #0f62fe;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: #e8f0fe;
+  color: #0f3d91;
+}
+
+.btn-danger {
+  background: #d62828;
+  color: #ffffff;
+}
+
+.btn-ghost {
+  background: #f4f4f4;
+  color: #1f2937;
+  border-color: #dadada;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message {
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 0;
+}
+
+.message.success {
+  background: #ecfdf3;
+  color: #1a7f37;
+  border: 1px solid #b7ebc6;
+}
+
+.message.error {
+  background: #fff2f0;
+  color: #b42318;
+  border: 1px solid #fecaca;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #e8e8e8;
+  text-align: left;
+  padding: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 6px;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.modal-card {
+  width: min(560px, 100%);
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e1e1e1;
+}
+
+.modal-header,
+.modal-footer {
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+}
+
+.modal-body {
+  padding: 16px;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+}
+
+.form input {
+  border: 1px solid #c4c4c4;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.detail-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.detail-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+@media (max-width: 768px) {
+  .topbar,
+  .panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+}
